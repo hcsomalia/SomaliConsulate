@@ -1,0 +1,54 @@
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url(../fonts/manrope-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url(../fonts/manrope-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{--sky:#418fde;--navy:#17355c;--ink:#111;--mute:#5a6472;--line:#dfe4ea;--link:#1a56b0;--mark:72px}
+*{box-sizing:border-box}
+body{margin:0;background:#e2e7ec;color:var(--ink);font-family:Manrope,system-ui,"Segoe UI",Arial,sans-serif;line-height:1.5}
+
+.site{max-width:1200px;margin:0 auto;background:#fff;min-height:100vh}
+.site .container{max-width:none;padding-left:32px;padding-right:32px}
+
+.ico{display:inline-block;flex:none;width:20px;height:20px;background:currentColor;-webkit-mask:url(../icons/translate.svg) center/contain no-repeat;mask:url(../icons/translate.svg) center/contain no-repeat}
+
+.top{color:#fff;padding:50px 0;background:#1d3d66;background:linear-gradient(90deg,#418fde 0%,#3678c0 14%,#2a5a95 30%,#1d3d66 78%,#1d3d66 100%)}
+.brand{flex:1 1 0;display:flex;align-items:center;gap:18px;min-width:0;color:#fff;text-decoration:none}
+.brand svg{flex:none;width:56px;height:56px}
+.brand h1{min-width:0;margin:0;font-size:24px;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+
+.lang{position:relative;flex:none}
+.lang summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;background:#fff;color:var(--navy);font-weight:800;font-size:15px;border-radius:999px;padding:9px 16px 9px 12px;user-select:none}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px);margin-left:2px}
+.lang[open] summary::after{transform:rotate(-135deg) translate(-2px,0)}
+.lang summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lang ul{position:absolute;right:0;top:calc(100% + 8px);z-index:10;min-width:170px;margin:0;padding:6px;list-style:none;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(10,30,60,.28)}
+.lang li a{display:block;padding:9px 12px;border-radius:9px;color:var(--ink);text-decoration:none;font-weight:600}
+.lang li a:hover,.lang li a:focus-visible{background:#eaf2fc}
+.lang li a[aria-current]{color:var(--link);font-weight:800}
+.lang li .ico{display:none}
+.bars{display:none}
+
+.band{background:var(--navy);height:50px}
+
+.card-box{border:1px solid var(--line);padding:34px 36px;margin:36px 0 0}
+.card-box h2{margin:0 0 22px;font-size:26px;font-weight:800}
+.contacts{list-style:none;margin:0;padding:0}
+.contacts li.row{--bs-gutter-x:0;align-items:baseline;margin:0;padding:18px 0;border-top:1px solid var(--line)}
+.contacts .label{color:var(--mute);font-size:15px}
+.contacts .value{font-weight:700;font-size:18px;overflow-wrap:anywhere}
+.contacts .value a{color:var(--link);text-decoration:none}
+.contacts .value a:hover{text-decoration:underline}
+
+.site-footer{margin-top:44px;padding-bottom:48px;color:var(--mute);font-size:16px}
+hr.blue{border:0;height:3px;background:var(--sky);margin:0 0 32px;opacity:1}
+.foot-info{display:grid;gap:28px;align-content:start}
+.foot-row{display:grid;grid-template-columns:var(--mark) 1fr;gap:24px;align-items:center}
+.foot-row p{margin:0}
+.foot-row a{color:var(--link)}
+.foot-badge{display:flex;align-items:center;justify-content:center;height:32px;background:var(--sky);color:#fff;font-weight:800;font-size:14px;white-space:nowrap}
+.ccsize{display:block;width:var(--mark);height:var(--mark);object-fit:contain}
+.foot-langs ul{list-style:none;margin:0;padding:0;display:grid;gap:14px;justify-items:end}
+.foot-langs a{display:inline-flex;align-items:center;gap:10px;color:var(--link);font-weight:800;font-size:18px;text-decoration:none}
+.foot-langs a:hover{text-decoration:underline}
+.foot-langs a[aria-current]{color:var(--ink);pointer-events:none}
+.foot-langs .ico{width:26px;height:26px;opacity:.55}

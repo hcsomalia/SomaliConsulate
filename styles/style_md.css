@@ -1,0 +1,38 @@
+@media (max-width:991px){
+  .foot-langs ul{justify-items:start}
+}
+
+
+@media (max-width:767px){
+  :root{--mark:64px}
+  body{font-size:15px}
+  .site .container{padding-left:16px;padding-right:16px}
+
+  .top{padding:24px 0}
+  .brand{gap:12px}
+  .brand svg{width:40px;height:40px}
+  .brand h1{font-size:15px;line-height:1.3}
+  .band{height:44px}
+
+  .lang summary{width:44px;height:44px;padding:0;justify-content:center;background:transparent;color:#fff}
+  .lang summary .ico,.lang .lang-name,.lang summary::after{display:none}
+  .bars{display:block;width:24px;height:2px;background:#fff;box-shadow:0 -8px 0 #fff,0 8px 0 #fff}
+  .lang ul{min-width:220px;padding:8px;border-radius:12px}
+  .lang li a{display:flex;align-items:center;gap:10px;padding:12px;font-size:16px;font-weight:700;color:var(--link)}
+  .lang li a[aria-current]{color:var(--ink)}
+  .lang li .ico{display:inline-block;width:24px;height:24px;opacity:.6}
+
+  .card-box{padding:0;margin-top:20px}
+  .card-box h2{font-size:19px;margin:0;padding:18px 18px 14px}
+  .contacts li.row{padding:14px 18px}
+  .contacts .label{font-size:14px;margin-bottom:6px}
+  .contacts .label::after{content:":"}
+  .contacts .value{font-size:16px}
+
+  .site-footer{margin-top:28px;padding-bottom:36px;font-size:14px}
+  hr.blue{margin-bottom:24px}
+  .foot-row{gap:16px}
+  .foot-badge{font-size:12px}
+  .foot-langs a{font-size:16px}
+  .foot-langs .ico{width:22px;height:22px}
+}

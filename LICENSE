@@ -1,0 +1,32 @@
+Copyright (c) 2026 Honorary Consulate of the Federal Republic of Somalia in Kyiv
+(Почесне консульство Федеративної Республіки Сомалі у м. Київ)
+
+The design, layout, code and original text of this website are licensed under
+the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+License (CC BY-NC-ND 4.0).
+
+Summary:    https://creativecommons.org/licenses/by-nc-nd/4.0/
+Full text:  https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+You are free to share the material (copy and redistribute it in any medium or
+format) under these terms: you must give appropriate credit and a link to the
+license, you may not use it for commercial purposes, and if you remix,
+transform, or build upon it, you may not distribute the modified material.
+
+NOT covered by this license
+---------------------------
+- Names, addresses, telephone numbers, e-mail addresses and other contact
+  details of the consulate and its staff.
+- Flags, emblems and other state symbols.
+- Third-party components listed below, which keep their own licenses.
+
+Third-party components
+----------------------
+- Manrope font: SIL Open Font License 1.1 (see fonts/OFL-Manrope.txt).
+  Copyright 2019 The Manrope Project Authors.
+- Bootstrap Grid (bootstrap-grid.min.css): MIT License.
+  Copyright The Bootstrap Authors. The license notice is kept in the file header.
+- translate.svg is a Bootstrap Icons glyph: MIT License.
+  Copyright The Bootstrap Authors.
+- Creative Commons icon (icons/creativecommons.webp): CC trademark artwork,
+  used to indicate the license (see https://creativecommons.org/policies).
